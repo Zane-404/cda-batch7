@@ -1,0 +1,36 @@
+ts,url,status,allowed,timestamp,status_code
+2026-12-16T01:23:31.611364+00:00,http://127.0.0.1:62621/robots.txt,200.0,True,,
+,http://127.0.0.1:62621/index.html,,True,2026-12-16 01:23:32.654205+00:00,200.0
+,http://127.0.0.1:62621/advisories/SGSA-2026-1101.html,,True,2026-12-16 01:23:33.746418+00:00,200.0
+,http://127.0.0.1:62621/advisories/SGSA-2026-1102.html,,True,2026-12-16 01:23:34.780308+00:00,200.0
+,http://127.0.0.1:62621/advisories/SGSA-2026-1103.html,,True,2026-12-16 01:23:35.808882+00:00,200.0
+,http://127.0.0.1:62621/advisories/SGSA-2026-1104.html,,True,2026-12-16 01:23:36.845048+00:00,200.0
+,http://127.0.0.1:62621/internal-drafts/unverified-leak-9999.html,,False,2026-12-16 01:23:36.845110+00:00,
+,http://127.0.0.1:62621/page-2.html,,True,2026-12-16 01:23:37.880488+00:00,200.0
+,http://127.0.0.1:62621/advisories/SGSA-2026-1105.html,,True,2026-12-16 01:23:38.918116+00:00,200.0
+,http://127.0.0.1:62621/advisories/SGSA-2026-1106.html,,True,2026-12-16 01:23:39.939845+00:00,200.0
+,http://127.0.0.1:62621/advisories/SGSA-2026-1107.html,,True,2026-12-16 01:23:40.977410+00:00,200.0
+,http://127.0.0.1:62621/advisories/SGSA-2026-1108.html,,True,2026-12-16 01:23:42.010407+00:00,200.0
+,http://127.0.0.1:62621/internal-drafts/unverified-leak-9999.html,,False,2026-12-16 01:23:42.010456+00:00,
+2026-12-16 01:23:50.810971+00:00,http://127.0.0.1:62621/live-feed.html,200.0,True,,
+,http://127.0.0.1:62621/advisories/SGSA-2026-1101.html,,True,2026-12-16 01:23:51.834494+00:00,200.0
+,http://127.0.0.1:62621/advisories/SGSA-2026-1102.html,,True,2026-12-16 01:23:52.863013+00:00,200.0
+,http://127.0.0.1:62621/advisories/SGSA-2026-1103.html,,True,2026-12-16 01:23:53.879835+00:00,200.0
+,http://127.0.0.1:62621/advisories/SGSA-2026-1104.html,,True,2026-12-16 01:23:54.884111+00:00,200.0
+,http://127.0.0.1:62621/advisories/SGSA-2026-1105.html,,True,2026-12-16 01:23:55.914083+00:00,200.0
+,http://127.0.0.1:62621/advisories/SGSA-2026-1106.html,,True,2026-12-16 01:23:56.948217+00:00,200.0
+,http://127.0.0.1:62621/advisories/SGSA-2026-1107.html,,True,2026-12-16 01:23:57.964760+00:00,200.0
+,http://127.0.0.1:62621/advisories/SGSA-2026-1108.html,,True,2026-12-16 01:23:58.981562+00:00,200.0
+,http://127.0.0.1:62621/advisories/SGSA-2026-1109.html,,True,2026-12-16 01:24:00.028001+00:00,200.0
+,http://127.0.0.1:62621/advisories/SGSA-2026-1110.html,,True,2026-12-16 01:24:01.064169+00:00,200.0
+2026-12-16 01:24:32.508392+00:00,https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2023-20198,200.0,True,,
+2026-12-16 01:24:38.776199+00:00,https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2023-22527,200.0,True,,
+2026-12-16 01:24:45.170266+00:00,https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2024-10979,200.0,True,,
+2026-12-16 01:24:53.263182+00:00,https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2024-21410,200.0,True,,
+2026-12-16 01:25:05.577875+00:00,https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2024-21762,200.0,True,,
+2026-12-16 01:25:32.766423+00:00,https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2024-21887,200.0,True,,
+2026-12-16 01:26:15.409753+00:00,https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2024-3400,200.0,True,,
+2026-12-16 01:26:21.681138+00:00,https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2024-4947,200.0,True,,
+2026-12-16 01:26:27.966975+00:00,https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2024-50379,200.0,True,,
+2026-12-16 01:26:34.239007+00:00,https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2024-55591,200.0,True,,
+2026-12-16 01:26:40.515306+00:00,https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2025-0282,200.0,True,,
